@@ -4,10 +4,6 @@ I built a console-based meal planner to strengthen my ability to create practica
 
 The purpose of this software is to practice Kotlin syntax and object-oriented programming while creating a tool that could help someone organize meals for the week. The project demonstrates immutable and mutable variables, expressions, conditionals, loops, functions, classes, collections, data classes, and different uses of the `when` keyword. Input validation also makes the program more reliable and user-friendly.
 
-The software demonstration video will be added when I am able to record the required walkthrough.
-
-[Software Demo Video](http://youtube.link.goes.here)
-
 # Development Environment
 
 I developed and tested this program using Visual Studio Code, the VS Code integrated terminal, OpenJDK 21, and the Kotlin/JVM compiler. I also used shell commands to compile the Kotlin source file into an executable Java archive and run it with Java.
